@@ -1,1 +1,1 @@
-<h1>//TODO</h1>
+<a href="https://github.com/mrmcscreamypant/illiteracy-engine/wiki/About">About</a>
