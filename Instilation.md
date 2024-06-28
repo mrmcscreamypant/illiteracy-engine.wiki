@@ -1,4 +1,4 @@
-<h1>Installation</h1>
+<h1>Insilation</h1>
 
 First, install the prerequisite python modules:<br>
 `pip install bottle Threading`
